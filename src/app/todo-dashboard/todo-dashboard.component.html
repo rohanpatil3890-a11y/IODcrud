@@ -1,0 +1,22 @@
+<div class="row">
+    <div class="col-md-6">
+        <app-todo-form 
+      (emitUpdateTodo) = "getUpdateObj($event)"
+    [patchDataEditObj] = "editedTodoObj"
+        (emitNewTodo) = "getNewTodo($event)"
+        >
+            
+        </app-todo-form>
+    </div>
+    <div class="col-md-6">
+        
+        <app-todo-list 
+
+        (emitEditNewTodo)="getEditTodo($event)"
+        
+        (emitTodoDelete)="getremoveId($event)"
+        [todoArr] ="todoArr"> 
+
+        </app-todo-list>
+    </div>
+</div>
