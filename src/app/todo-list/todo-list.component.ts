@@ -17,7 +17,7 @@ export class TodoListComponent implements OnInit {
 
   @Output() emitTodoDelete : EventEmitter<string> = new EventEmitter<string>();
   @Output() emitEditNewTodo : EventEmitter<Itodo> = new EventEmitter<Itodo>();
-
+   
 
 
   

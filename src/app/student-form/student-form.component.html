@@ -1,1 +1,24 @@
-<p>student-form works!</p>
+<div class="card">
+  <div class="card-body">
+    <form #studentForm="ngForm" (ngSubmit)="onAddStudent()">
+      <div class="form-group">
+        <label for="FirstName">First Name</label>
+        <input required ngModel name="fname" #fname="ngModel" type="text" class="form-control">
+        <label for="FirstLname">Last Name</label>
+
+        <input required ngModel name="lname" #lname="ngModel" type="text" class="form-control">
+        <label for="FirstName">Email</label>
+        <input required ngModel name="email" #email="ngModel" type="text" class="form-control">
+        <label for="FirstName">Conatct</label>
+        <input required ngModel name="contact" #contact="ngModel" type="text" class="form-control">
+      </div>
+      <button
+      *ngIf="!IsInEditMode"
+      class="w-100" mat-raised-button color="primary">Add</button>
+      <button
+      (click)="onupdateObj()"
+      *ngIf="IsInEditMode"
+       type="button" class="w-100" mat-raised-button color="primary">Update</button>
+    </form>
+  </div>
+</div>

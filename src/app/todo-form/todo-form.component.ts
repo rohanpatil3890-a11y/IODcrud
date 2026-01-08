@@ -57,7 +57,6 @@ export class TodoFormComponent implements OnInit, OnChanges{
       this.todoform.reset();
       this.emitNewTodo.emit(todo);
 
-
     }
 
   }

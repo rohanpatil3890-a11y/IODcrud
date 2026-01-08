@@ -1,1 +1,36 @@
-<p>student-list works!</p>
+<ng-container *ngIf="getStudentArr.length > 0; else noStudent">
+    <table class="table table-bordered bg-white">
+        <thead>
+            <tr>
+                <th>Sr.No</th>
+                <th>Full Name</th>
+                <th>Email</th>
+                <th>Contact</th>
+                <th>Edit</th>
+                <th>Remove</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let student of getStudentArr; let i = index;">
+                <td>{{i + 1}}</td>
+                <td>{{student.fname}} {{student.lname}}</td>
+                <td>{{student.email}}</td>
+                <td>{{student.contact}}</td>
+                <td> <button
+                    (click)="onEdit(student)"
+                    mat-mini-fab color="primary" aria-label="Example icon button with a menu icon">
+                        <mat-icon>edit</mat-icon>
+                    </button></td>
+                <td> <button
+                    (click)="onRemove(student)"
+                    mat-mini-fab color="warn" aria-label="Example icon button with a menu icon">
+                        <mat-icon>delete</mat-icon>
+                    </button></td>
+            </tr>
+        </tbody>
+    </table>
+</ng-container>
+
+<ng-template #noStudent>
+   <p class="alert alert-primary">No student !!!</p>
+</ng-template>

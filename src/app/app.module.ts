@@ -6,6 +6,7 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import {MatButtonModule} from '@angular/material/button';
 import {MatIconModule} from '@angular/material/icon';
 import {MatSnackBarModule} from '@angular/material/snack-bar';
+import {MatDialogModule} from '@angular/material/dialog'
 import { TodoDashboardComponent } from './todo-dashboard/todo-dashboard.component';
 import { TodoListComponent } from './todo-list/todo-list.component';
 import { TodoFormComponent } from './todo-form/todo-form.component';
@@ -13,6 +14,7 @@ import { FormsModule } from '@angular/forms';
 import { StudentDashboardComponent } from './student-dashboard/student-dashboard.component';
 import { StudentListComponent } from './student-list/student-list.component';
 import { StudentFormComponent } from './student-form/student-form.component';
+import { GetconformComponent } from './getconform/getconform.component';
 
 @NgModule({
   declarations: [
@@ -22,7 +24,8 @@ import { StudentFormComponent } from './student-form/student-form.component';
     TodoFormComponent,
     StudentDashboardComponent,
     StudentListComponent,
-    StudentFormComponent
+    StudentFormComponent,
+    GetconformComponent
   ],
   imports: [
     BrowserModule,
@@ -30,7 +33,8 @@ import { StudentFormComponent } from './student-form/student-form.component';
     MatButtonModule,
     MatIconModule,
     FormsModule,
-    MatSnackBarModule
+    MatSnackBarModule,
+    MatDialogModule
   ],
   providers: [],
   bootstrap: [AppComponent]

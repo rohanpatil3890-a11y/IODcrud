@@ -1,1 +1,22 @@
-<p>student-dashboard works!</p>
+
+
+<div class="row">
+    <div class="col-md-5">
+
+        <app-student-form 
+        (EmitupdateObj)="getUpdateObj($event)"
+        [EditObj]="EditObj"
+        (EmitNewStudentObj)="getnewstudentobj($event)"
+        >
+
+        </app-student-form>
+    </div>
+    <div class="col-md-7">
+        <app-student-list 
+        (emitEditNewstudent)="emitEditStudent($event)"
+        (removeStudent)="removestudentArr($event)"
+        [getStudentArr] = "studentsArr">
+
+        </app-student-list>
+    </div>
+</div>
