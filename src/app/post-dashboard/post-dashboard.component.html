@@ -1,0 +1,22 @@
+<div class="container mt-4">
+
+    <app-post-form 
+    (EmitUpdateObj)="UpdatedObj($event)"
+    [EditPostObj]="EditPostObj"
+    (EmitNewObj)="AddNewObj($event)"
+    >
+
+    </app-post-form>
+
+</div>
+
+<div class="container mt-5">
+    <app-post-list
+    (EmitEditObj)="EditObj($event)"
+    [postArr]="postArr"
+
+    
+    >
+
+    </app-post-list>
+</div>

@@ -1,0 +1,15 @@
+     
+     <app-product-form 
+     (emitUpdateObj)="onUpdate($event)"
+     [Patchdataform]="Patchdataform"
+     (emitNewObj)="onAddNewObj($event)"
+     >
+      
+     </app-product-form>
+
+      <app-product-list 
+      (emitEditObj)="EditObj($event)"
+      [productObj]="productArr">
+
+      </app-product-list>
+ 

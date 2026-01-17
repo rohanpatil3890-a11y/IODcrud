@@ -1,0 +1,89 @@
+<div class="row">
+  <div class="col-md-10 offset-md-1">
+    <div class="card p-3">
+      <form #productForm="ngForm" (ngSubmit)="AddData()">
+        <div class="form-group d-flex justify-content-between">
+          <label for="productTitle" class="mr-2">Title:</label>
+          <input ngModel name="title" #title="ngModel" type="text" class="form-control ml-2">
+          <label class="ml-2" for="Productcategory" class="ml-2">Category:</label>
+          <input ngModel name="category" #category="ngModel" type="text" class="form-control ml-2">
+        </div>
+        <div class="form-group d-flex justify-content-between">
+          <label for="Productprice" class="mr-2">Price:</label>
+          <input ngModel name="price" #price="ngModel" type="text" class="form-control ml-2">
+          <label for="Productrating" class="ml-2">Rating:</label>
+          <select ngModel name="rating" #rating="ngModel" class="form-control ml-2">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="Productdescription">Description:</label>
+          <textarea ngModel name="description" #description="ngModel" type="text" class="form-control"></textarea>
+          <label for="ProductImage">Image Url :</label>
+          <input ngModel name="img" #img="ngModel" type="text" class="form-control">
+        </div>
+        <button
+        *ngIf="!isinEditMode"
+        type="submit" mat-raised-button color="primary" class="AddBtn w-100">
+          Add
+        </button>
+          <button
+          (click)="onUpdate()"
+        *ngIf="isinEditMode"
+        type="button" mat-raised-button color="primary" class="AddBtn w-100">
+          Update
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+<!-- 
+<div class="mt-5">
+  <div class="row m-0">
+    <div class="col-md-10 offset-md-1">
+      <div class="card p-3">
+        <div class="form-group d-flex justify-content-between align-item-center">
+          <label for="ProductTitle" class="mr-2">Title:</label>
+          <input type="text" #ProductTitle class="form-control ml-2">
+          <label for="Productcategory" class="ml-2">Category:</label>
+          <input type="text" #Productcategory class="form-control ml-2">
+        </div>
+
+        <div class="form-group d-flex justify-content-between align-item-center">
+          <label for="Productprice" class="mr-2">Price:</label>
+          <input type="text" #Productprice class="form-control ml-2">
+          <label for="Productrating" class="ml-2">Rating:</label>
+          <select #Productrating class="form-control ml-2">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="Productdescription">Description:</label>
+          <textarea type="text" #Productdescription class="form-control"></textarea>
+          <label for="ProductImage">Image Url :</label>
+          <input type="text" #ProductImage class="form-control">
+        </div>
+        <button
+         (click)="AddProductCard()"
+        mat-raised-button color="primary" class="AddBtn">
+          Add
+        </button>
+      </div>
+    </div>
+  </div>
+</div> -->
